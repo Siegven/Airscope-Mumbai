@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+__pycache__
+*.pyc
+.pytest_cache
+venv
+.venv
+frontend/node_modules
+frontend/dist
+data/warehouse
+data/backfill_progress.json
